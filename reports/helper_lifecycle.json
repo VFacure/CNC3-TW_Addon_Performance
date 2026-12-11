@@ -1,0 +1,7577 @@
+[
+ {
+  "object": "FR_CampaignAIBlocker",
+  "file": "CrawlerAI.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": true,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_PaidCrawlerProviderAlien",
+  "file": "assets/GameObject_FSC_PaidCrawlerProviderAlien.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": true,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_PaidCrawlerProviderGDI",
+  "file": "assets/GameObject_FSC_PaidCrawlerProviderGDI.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": true,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_PaidCrawlerProviderNOD",
+  "file": "assets/GameObject_FSC_PaidCrawlerProviderNOD.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": true,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerAlien",
+  "file": "CrawlerAI.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "FSC_AlienPhantasm",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "FSC_AlienShardWalker",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "AlienDronePlatform",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "AlienDronePlatformPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "AlienMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "AlienMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerAlien",
+    "host": "AlienMobileWarpBeacon",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerGDI",
+  "file": "Arrival041.xml",
+  "lifetime": "3s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": null,
+    "host": "GDIConstructionYard",
+    "module": "SpawnBehavior",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "GDIConstructionYardPVEGameMode",
+    "module": "SpawnBehavior",
+    "repeat": "once"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerGDIDefensive",
+  "file": "Arrival041.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIArcus",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIBulldog",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHammerhead_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHunterTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHurricane",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIMammothTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIMastodon",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOrca_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIPaladin",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISheppardTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIShockwave",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_StructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_VehicleToStructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_VehicleToStructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDITitan_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIWolf",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneEnforcer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneEnforcerSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneLancer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneLancerSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIAAScout",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIPaladinTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIColossus",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIJuggernaught_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneShatterer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneShatterer_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIArmadillo",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDICommando_EA",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIDisruptor",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIJetpackTrooper",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIOrcaBattleFortress",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDITitan",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIZoneDefenderSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerGDIOffensive",
+  "file": "Arrival041.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIArcus",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIBulldog",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHammerhead_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHunterTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHurricane",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIMammothTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIMastodon",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOrca_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIPaladin",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISheppardTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIShockwave",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_StructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_VehicleToStructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_VehicleToStructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDITitan_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIWolf",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneEnforcer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneEnforcerSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneLancer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneLancerSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIAAScout",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIPaladinTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIColossus",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIJuggernaught_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneShatterer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneShatterer_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIArmadillo",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDICommando_EA",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIDisruptor",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIJetpackTrooper",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIOrcaBattleFortress",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDITitan",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIZoneDefenderSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerGDISupport",
+  "file": "Arrival041.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIArcus",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIBulldog",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIDefensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHammerhead_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHunterTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIHurricane",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIMammothTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIMastodon",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOffensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIOrca_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIPaladin",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISheppardTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIShockwave",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_StructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_VehicleToStructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDISupportCrawler_VehicleToStructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDITitan_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIWolf",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneEnforcer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneEnforcerSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneLancer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneLancerSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Elite",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIRhino_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIAAScout",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Heroic",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIThunderhead_Deployed_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIPaladinTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIColossus",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIJuggernaught_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneShatterer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FSC_GDIZoneShatterer_Veteran",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIArmadillo",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDICommando_EA",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIDisruptor",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIJetpackTrooper",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIOrcaBattleFortress",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDITitan",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "GDIZoneDefenderSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerGDI",
+    "host": "FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerNOD",
+  "file": "Arrival041.xml",
+  "lifetime": "3s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": null,
+    "host": "NODConstructionYard",
+    "module": "SpawnBehavior",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "NODConstructionYardPVEGameMode",
+    "module": "SpawnBehavior",
+    "repeat": "once"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerNODDefensive",
+  "file": "Arrival041.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODBasilisk",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCenturion",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCobra",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCyborgCommando_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDevilsTongue",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEiffel",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEnlightened",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEnlightenedSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODFlameTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODHarpy",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODHighConfessor",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODMontauk",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODRaiderTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODReaperSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSalamander",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODScorpionTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSiren",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODStealthTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_StructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_VehicleToStructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_VehicleToStructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODTemplar",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODTemplarSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODViper",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODUnderminer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODWidow",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODIndra",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODPurifier",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODMantis",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODAvengerTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODDecimatorSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMantis",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODObliterator",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODSpiderDrone",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODTerrorDrone",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODToxinTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerNODOffensive",
+  "file": "Arrival041.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODBasilisk",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCenturion",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCobra",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCyborgCommando_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDevilsTongue",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEiffel",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEnlightened",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEnlightenedSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODFlameTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODHarpy",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODHighConfessor",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODMontauk",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODRaiderTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODReaperSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSalamander",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODScorpionTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSiren",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODStealthTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_StructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_VehicleToStructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_VehicleToStructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODTemplar",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODTemplarSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODViper",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODUnderminer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODWidow",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODIndra",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODPurifier",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODMantis",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODAvengerTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODDecimatorSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMantis",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODObliterator",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODSpiderDrone",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODTerrorDrone",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODToxinTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIControllerNODSupport",
+  "file": "Arrival041.xml",
+  "lifetime": "120s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AISpecialPowerUpdate",
+   "LifetimeUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODBasilisk",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCenturion",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCobra",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODCyborgCommando_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDefensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODDevilsTongue",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEiffel",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEnlightened",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODEnlightenedSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODFlameTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODHarpy",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODHighConfessor",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODMontauk",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODOffensiveCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODRaiderTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODReaperSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSalamander",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODScorpionTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSiren",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODStealthTank_EP1",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_StructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_TransformingToVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_VehicleToStructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODSupportCrawler_VehicleToStructureVehicle",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODTemplar",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODTemplarSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODViper",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODUnderminer",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODWidow",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODIndra",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODPurifier",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FSC_NODMantis",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODAvengerTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODDecimatorSquad",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODMantis",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODObliterator",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODSpiderDrone",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODTerrorDrone",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "NODToxinTank",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODOffensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODDefensiveCrawler_Deployed",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   },
+   {
+    "ocl": "OCL_FR_InitControllerNOD",
+    "host": "FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1000",
+     "3000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantGDIDefensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishGDIDefensiveUplink",
+    "host": "FR_AIResearchTimerGDIDefensiveUplink",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "5000",
+     "5000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantGDIDefensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishGDIDefensiveWeapons",
+    "host": "FR_AIResearchTimerGDIDefensiveWeapons",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "20000",
+     "20000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantGDIOffensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishGDIOffensiveUplink",
+    "host": "FR_AIResearchTimerGDIOffensiveUplink",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "5000",
+     "5000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantGDIOffensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishGDIOffensiveWeapons",
+    "host": "FR_AIResearchTimerGDIOffensiveWeapons",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "20000",
+     "20000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantGDISupportUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishGDISupportUplink",
+    "host": "FR_AIResearchTimerGDISupportUplink",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "5000",
+     "5000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantGDISupportWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishGDISupportWeapons",
+    "host": "FR_AIResearchTimerGDISupportWeapons",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "20000",
+     "20000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantNODDefensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishNODDefensiveUplink",
+    "host": "FR_AIResearchTimerNODDefensiveUplink",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "5000",
+     "5000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantNODDefensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishNODDefensiveWeapons",
+    "host": "FR_AIResearchTimerNODDefensiveWeapons",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "20000",
+     "20000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantNODOffensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishNODOffensiveUplink",
+    "host": "FR_AIResearchTimerNODOffensiveUplink",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "5000",
+     "5000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantNODOffensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishNODOffensiveWeapons",
+    "host": "FR_AIResearchTimerNODOffensiveWeapons",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "20000",
+     "20000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantNODSupportUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishNODSupportUplink",
+    "host": "FR_AIResearchTimerNODSupportUplink",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "5000",
+     "5000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchGrantNODSupportWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchFinishNODSupportWeapons",
+    "host": "FR_AIResearchTimerNODSupportWeapons",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "20000",
+     "20000"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerGDIDefensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "6.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartGDIDefensiveUplink",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerGDIDefensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "21.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartGDIDefensiveWeapons",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerGDIOffensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "6.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartGDIOffensiveUplink",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerGDIOffensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "21.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartGDIOffensiveWeapons",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerGDISupportUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "6.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartGDISupportUplink",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerGDISupportWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "21.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartGDISupportWeapons",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerNODDefensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "6.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartNODDefensiveUplink",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerNODDefensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "21.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartNODDefensiveWeapons",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerNODOffensiveUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "6.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartNODOffensiveUplink",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerNODOffensiveWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "21.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartNODOffensiveWeapons",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerNODSupportUplink",
+  "file": "CrawlerAI.xml",
+  "lifetime": "6.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartNODSupportUplink",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_AIResearchTimerNODSupportWeapons",
+  "file": "CrawlerAI.xml",
+  "lifetime": "21.0s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FR_AIResearchStartNODSupportWeapons",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_ArrivalVisual_AlienDeploymentMeteor",
+  "file": "Arrival041.xml",
+  "lifetime": "1.4s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FR_OCL_Arrival_AlienMCV",
+    "host": "AlienDeploymentMeteorBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_ArrivalVisual_AlienDeploymentMeteorPVEGameMode",
+  "file": "Arrival041.xml",
+  "lifetime": "1.4s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FR_OCL_Arrival_AlienMCVPVEGameMode",
+    "host": "AlienDeploymentMeteorBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_ArrivalVisual_GDIDeploymentDropPod",
+  "file": "Arrival041.xml",
+  "lifetime": "2.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FR_OCL_Arrival_GDIMCV",
+    "host": "GDIDeploymentPodBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_ArrivalVisual_GDIDeploymentDropPodPVEGameMode",
+  "file": "Arrival041.xml",
+  "lifetime": "2.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FR_OCL_Arrival_GDIMCVPVEGameMode",
+    "host": "GDIDeploymentPodBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_ArrivalVisual_NODDeploymentBurrowPod",
+  "file": "Arrival041.xml",
+  "lifetime": "1.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FR_OCL_Arrival_NODMCV",
+    "host": "NODDeploymentPodBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FR_ArrivalVisual_NODDeploymentBurrowPodPVEGameMode",
+  "file": "Arrival041.xml",
+  "lifetime": "1.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FR_OCL_Arrival_NODMCVPVEGameMode",
+    "host": "NODDeploymentPodBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_Delivery_GDIDefensiveCrawler",
+  "file": "assets/GameObject_FSC_Delivery_GDIDefensiveCrawler.xml",
+  "lifetime": "2.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_SpawnGDIDefensiveCrawler",
+    "host": "GDISpaceCommandUplink",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeGDIDefensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_Delivery_GDIOffensiveCrawler",
+  "file": "assets/GameObject_FSC_Delivery_GDIOffensiveCrawler.xml",
+  "lifetime": "2.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_SpawnGDIOffensiveCrawler",
+    "host": "GDISpaceCommandUplink",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeGDIOffensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_Delivery_GDISupportCrawler",
+  "file": "assets/GameObject_FSC_Delivery_GDISupportCrawler.xml",
+  "lifetime": "2.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_SpawnGDISupportCrawler",
+    "host": "GDISpaceCommandUplink",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeGDISupportCrawler",
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_Delivery_NODDefensiveCrawler",
+  "file": "assets/GameObject_FSC_Delivery_NODDefensiveCrawler.xml",
+  "lifetime": "1.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_SpawnNODDefensiveCrawler",
+    "host": "NODTiberiumLiquidationFacility",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeNODDefensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_Delivery_NODOffensiveCrawler",
+  "file": "assets/GameObject_FSC_Delivery_NODOffensiveCrawler.xml",
+  "lifetime": "1.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_SpawnNODOffensiveCrawler",
+    "host": "NODTiberiumLiquidationFacility",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeNODOffensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_Delivery_NODSupportCrawler",
+  "file": "assets/GameObject_FSC_Delivery_NODSupportCrawler.xml",
+  "lifetime": "1.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_SpawnNODSupportCrawler",
+    "host": "NODTiberiumLiquidationFacility",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeNODSupportCrawler",
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_EmergencyRequisitionsProviderAlien",
+  "file": "assets/GameObject_FSC_EmergencyRequisitionsProviderAlien.xml",
+  "lifetime": null,
+  "replaced_by": [
+   "FSC_FreeCrawlerSpent"
+  ],
+  "persistent": false,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderAlien",
+    "host": "AlienDeploymentMeteorBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderAlien",
+    "host": "AlienDronePlatform",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderAlien",
+    "host": "AlienDronePlatformPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderAlien",
+    "host": "AlienMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderAlien",
+    "host": "AlienMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_EmergencyRequisitionsProviderGDI",
+  "file": "assets/GameObject_FSC_EmergencyRequisitionsProviderGDI.xml",
+  "lifetime": null,
+  "replaced_by": [
+   "FSC_FreeCrawlerSpent"
+  ],
+  "persistent": false,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderGDI",
+    "host": "GDIMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderGDI",
+    "host": "GDIConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderGDI",
+    "host": "GDIDeploymentPodBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderGDI",
+    "host": "GDIConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderGDI",
+    "host": "GDIMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_EmergencyRequisitionsProviderNOD",
+  "file": "assets/GameObject_FSC_EmergencyRequisitionsProviderNOD.xml",
+  "lifetime": null,
+  "replaced_by": [
+   "FSC_FreeCrawlerSpent"
+  ],
+  "persistent": false,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderNOD",
+    "host": "NODMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderNOD",
+    "host": "NODConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderNOD",
+    "host": "NODDeploymentPodBeacon",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderNOD",
+    "host": "NODConstructionYardPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateSupplyProviderNOD",
+    "host": "NODMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_FreeCrawlerChoiceToken",
+  "file": "assets/GameObject_FSC_FreeCrawlerChoiceToken.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_FreeGDIOffensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeGDIDefensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeGDISupportCrawler",
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeNODOffensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeNODDefensiveCrawler",
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeNODSupportCrawler",
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeAlienMobilePortals",
+    "host": "FSC_FreeCrawlerProviderAlien",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_FreeAlienMobilePortals",
+    "host": "FR_AIControllerAlien",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FR_AIGDIOffensiveCrawler",
+    "host": "(no firer found)",
+    "repeat": "?"
+   },
+   {
+    "ocl": "OCL_FR_AIGDIDefensiveCrawler",
+    "host": "(no firer found)",
+    "repeat": "?"
+   },
+   {
+    "ocl": "OCL_FR_AIGDISupportCrawler",
+    "host": "(no firer found)",
+    "repeat": "?"
+   },
+   {
+    "ocl": "OCL_FR_AINODOffensiveCrawler",
+    "host": "(no firer found)",
+    "repeat": "?"
+   },
+   {
+    "ocl": "OCL_FR_AINODDefensiveCrawler",
+    "host": "(no firer found)",
+    "repeat": "?"
+   },
+   {
+    "ocl": "OCL_FR_AINODSupportCrawler",
+    "host": "(no firer found)",
+    "repeat": "?"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_FreeCrawlerProviderAlien",
+  "file": "assets/GameObject_FSC_FreeCrawlerProviderAlien.xml",
+  "lifetime": null,
+  "replaced_by": [
+   "FSC_FreeCrawlerSpent"
+  ],
+  "persistent": false,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderAlien",
+    "host": "AlienDronePlatform",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderAlien",
+    "host": "AlienDronePlatformPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderAlien",
+    "host": "AlienMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderAlien",
+    "host": "AlienMCVPVEGameMode",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_FreeCrawlerProviderGDI",
+  "file": "assets/GameObject_FSC_FreeCrawlerProviderGDI.xml",
+  "lifetime": null,
+  "replaced_by": [
+   "FSC_FreeCrawlerSpent"
+  ],
+  "persistent": false,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderGDI",
+    "host": "GDIMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderGDI",
+    "host": "GDIConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_FreeCrawlerProviderNOD",
+  "file": "assets/GameObject_FSC_FreeCrawlerProviderNOD.xml",
+  "lifetime": null,
+  "replaced_by": [
+   "FSC_FreeCrawlerSpent"
+  ],
+  "persistent": false,
+  "update_modules": [
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderNOD",
+    "host": "NODMCV",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_CreateFreeProviderNOD",
+    "host": "NODConstructionYard",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_FreeCrawlerRetireToken",
+  "file": "assets/GameObject_FSC_FreeCrawlerRetireToken.xml",
+  "lifetime": "1s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_RetireFreeChoice",
+    "host": "FSC_FreeCrawlerChoiceToken",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_FreeCrawlerSpent",
+  "file": "assets/GameObject_FSC_FreeCrawlerSpent.xml",
+  "lifetime": "1s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": null,
+    "host": "FSC_FreeCrawlerProviderGDI",
+    "module": "ReplaceSelfUpgrade",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "FSC_FreeCrawlerProviderNOD",
+    "module": "ReplaceSelfUpgrade",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "FSC_FreeCrawlerProviderAlien",
+    "module": "ReplaceSelfUpgrade",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "FSC_EmergencyRequisitionsProviderAlien",
+    "module": "ReplaceSelfUpgrade",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "FSC_EmergencyRequisitionsProviderGDI",
+    "module": "ReplaceSelfUpgrade",
+    "repeat": "once"
+   },
+   {
+    "ocl": null,
+    "host": "FSC_EmergencyRequisitionsProviderNOD",
+    "module": "ReplaceSelfUpgrade",
+    "repeat": "once"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIArbiterEarthquakeRadiateProjectile",
+  "file": "assets/GameObject_GDIArbiterEarthquakeRadiateProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIArcusMissileProjectile",
+  "file": "assets/GameObject_GDIArcusMissileProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIArcusMissileProjectile_HEATFS",
+  "file": "assets/GameObject_GDIArcusMissileProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIArcusMissileProjectile_Veteran",
+  "file": "assets/GameObject_GDIArcusMissileProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIArcusMissileProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_GDIArcusMissileProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIArcus_LoneHarbingerProjectile",
+  "file": "assets/GameObject_GDIArcus_LoneHarbingerProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIAvalancheGroundShakerProjectile",
+  "file": "assets/GameObject_GDIAvalancheGroundShakerProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIBulldogImpactRipshotCannonProjectile",
+  "file": "assets/GameObject_GDIBulldogImpactRipshotCannonProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIBulldogImpactRipshotCannonProjectile_FragmentationRegulators",
+  "file": "assets/GameObject_GDIBulldogImpactRipshotCannonProjectile_FragmentationRegulators.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIBulldogImpactRipshotCannonProjectile_FragmentationRegulators_Veteran",
+  "file": "assets/GameObject_GDIBulldogImpactRipshotCannonProjectile_FragmentationRegulators_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIBulldogImpactRipshotCannonProjectile_Veteran",
+  "file": "assets/GameObject_GDIBulldogImpactRipshotCannonProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIDropPodBase_GDIColossus",
+  "file": "assets/GameObject_FSC_GDIDropPodBase_GDIColossus.xml",
+  "lifetime": "1.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonGDIDeploymentPod_GDIColossus",
+    "host": "FSC_GDIDropPodBaseBeacon_GDIColossus",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIDropPodBase_GDIJuggernaught_EP1",
+  "file": "assets/GameObject_FSC_GDIDropPodBase_GDIJuggernaught_EP1.xml",
+  "lifetime": "1.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonGDIDeploymentPod_GDIJuggernaught_EP1",
+    "host": "FSC_GDIDropPodBaseBeacon_GDIJuggernaught_EP1",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIDropPodBase_GDIMammothTank_EP1",
+  "file": "assets/GameObject_FSC_GDIDropPodBase_GDIMammothTank_EP1.xml",
+  "lifetime": "1.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonGDIDeploymentPod_GDIMammothTank_EP1",
+    "host": "FSC_GDIDropPodBaseBeacon_GDIMammothTank_EP1",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIDropPodBase_GDIPaladinTank",
+  "file": "assets/GameObject_FSC_GDIDropPodBase_GDIPaladinTank.xml",
+  "lifetime": "1.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonGDIDeploymentPod_GDIPaladinTank",
+    "host": "FSC_GDIDropPodBaseBeacon_GDIPaladinTank",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerheadRocketProjectile",
+  "file": "assets/GameObject_FSC_GDIHammerheadRocketProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerheadRocketProjectile_HEATFS",
+  "file": "assets/GameObject_FSC_GDIHammerheadRocketProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerheadRocketProjectile_Veteran",
+  "file": "assets/GameObject_FSC_GDIHammerheadRocketProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerheadRocketProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_FSC_GDIHammerheadRocketProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerhead_EP1_RocketProjectile",
+  "file": "assets/GameObject_GDIHammerhead_EP1_RocketProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerhead_EP1_RocketProjectile_HEATFS",
+  "file": "assets/GameObject_GDIHammerhead_EP1_RocketProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerhead_EP1_RocketProjectile_Veteran",
+  "file": "assets/GameObject_GDIHammerhead_EP1_RocketProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHammerhead_EP1_RocketProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_GDIHammerhead_EP1_RocketProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHunterTankPenetratorCannonProjectile",
+  "file": "assets/GameObject_GDIHunterTankPenetratorCannonProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHunterTankPenetratorCannonProjectile_HEATFS",
+  "file": "assets/GameObject_GDIHunterTankPenetratorCannonProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHunterTankPenetratorCannonProjectile_HEATFS_Veteran",
+  "file": "assets/GameObject_GDIHunterTankPenetratorCannonProjectile_HEATFS_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIHunterTankPenetratorCannonProjectile_Veteran",
+  "file": "assets/GameObject_GDIHunterTankPenetratorCannonProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_MineProjectile",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_MineProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM_HarmonicResonator",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM_HarmonicResonator.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM_Veteran",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SonicArtilleryProjectileM_Veteran_HarmonicResonator",
+  "file": "assets/GameObject_GDIJuggernaut_EP1_SonicArtilleryProjectileM_Veteran_HarmonicResonator.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile_HarmonicResonators",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile_HarmonicResonators.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile_Veteran",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile_Veteran_HarmonicResonators",
+  "file": "assets/GameObject_FSC_GDIJuggernaut_EP1_SuperHeavySonicArtillery_Projectile_Veteran_HarmonicResonators.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMammothRocketPodMissileProjectile_HEATFS",
+  "file": "assets/GameObject_GDIMammothRocketPodMissileProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMammothRocketPodMissileProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_GDIMammothRocketPodMissileProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastdonMissilePodMissileProjectile",
+  "file": "assets/GameObject_GDIMastdonMissilePodMissileProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastdonMissilePodMissileProjectile_HEATFS",
+  "file": "assets/GameObject_GDIMastdonMissilePodMissileProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastdonMissilePodMissileProjectile_Veteran",
+  "file": "assets/GameObject_GDIMastdonMissilePodMissileProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastdonMissilePodMissileProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_GDIMastdonMissilePodMissileProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastodonBlaster_Projectile",
+  "file": "assets/GameObject_GDIMastodonBlaster_Projectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastodonBlaster_Projectile_HarmonicResonators",
+  "file": "assets/GameObject_GDIMastodonBlaster_Projectile_HarmonicResonators.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastodonBlaster_Projectile_Veteran",
+  "file": "assets/GameObject_GDIMastodonBlaster_Projectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMastodonBlaster_Projectile_Veteran_HarmonicResonators",
+  "file": "assets/GameObject_GDIMastodonBlaster_Projectile_Veteran_HarmonicResonators.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMissileSoldierMissileProjectile_HEATFS",
+  "file": "assets/GameObject_GDIMissileSoldierMissileProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIMissileSoldierMissileProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_GDIMissileSoldierMissileProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIOrcaMKIVMissileProjectile_TR",
+  "file": "assets/GameObject_GDIOrcaMKIVMissileProjectile_TR.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIOrcaMKIVMissileProjectile_TR_HEATFS",
+  "file": "assets/GameObject_GDIOrcaMKIVMissileProjectile_TR_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIOrcaMKIVMissileProjectile_TR_Veteran",
+  "file": "assets/GameObject_GDIOrcaMKIVMissileProjectile_TR_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIOrcaMKIVMissileProjectile_TR_Veteran_HEATFS",
+  "file": "assets/GameObject_GDIOrcaMKIVMissileProjectile_TR_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIPaladinLaserRefractionObjectOne",
+  "file": "assets/GameObject_GDIPaladinLaserRefractionObjectOne.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_GDIPaladinLaserRefractionOne",
+    "host": "weapon FSC_GDIPaladinRefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIPaladinLaserRefractionObjectThird",
+  "file": "assets/GameObject_GDIPaladinLaserRefractionObjectThird.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_GDIPaladinLaserRefractionThree",
+    "host": "weapon FSC_GDIPaladinRefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIPaladinLaserRefractionObjectTwo",
+  "file": "assets/GameObject_GDIPaladinLaserRefractionObjectTwo.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_GDIPaladinLaserRefractionTwo",
+    "host": "weapon FSC_GDIPaladinRefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIRhinoArtilleryProjectile",
+  "file": "assets/GameObject_FSC_GDIRhinoArtilleryProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIRhinoArtilleryProjectile_SeismicMunition",
+  "file": "assets/GameObject_FSC_GDIRhinoArtilleryProjectile_SeismicMunition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIRhinoArtilleryProjectile_SeismicMunition_Veteran",
+  "file": "assets/GameObject_FSC_GDIRhinoArtilleryProjectile_SeismicMunition_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIRhinoArtilleryProjectile_Veteran",
+  "file": "assets/GameObject_FSC_GDIRhinoArtilleryProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile",
+  "file": "assets/GameObject_GDITankShellProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile_SeismicMunition",
+  "file": "assets/GameObject_GDITankShellProjectile_SeismicMunition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile_SeismicMunition_Crawler",
+  "file": "assets/GameObject_GDITankShellProjectile_SeismicMunition_Crawler.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile_StructureSonic_CrawlerA",
+  "file": "assets/GameObject_GDITankShellProjectile_StructureSonic_CrawlerA.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile_Veteran",
+  "file": "assets/GameObject_GDITankShellProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile_Veteran_SeismicMunition",
+  "file": "assets/GameObject_GDITankShellProjectile_Veteran_SeismicMunition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDITankShellProjectile_Veteran_SeismicMunition_Crawler",
+  "file": "assets/GameObject_GDITankShellProjectile_Veteran_SeismicMunition_Crawler.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIThunderheadMissileProjectile",
+  "file": "assets/GameObject_FSC_GDIThunderheadMissileProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIThunderheadMissileProjectile_HEATFS",
+  "file": "assets/GameObject_FSC_GDIThunderheadMissileProjectile_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIThunderheadMissileProjectile_Veteran",
+  "file": "assets/GameObject_FSC_GDIThunderheadMissileProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_GDIThunderheadMissileProjectile_Veteran_HEATFS",
+  "file": "assets/GameObject_FSC_GDIThunderheadMissileProjectile_Veteran_HEATFS.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerA_LaserRefractionObjectOne",
+  "file": "assets/GameObject_NODCrawlerA_LaserRefractionObjectOne.xml",
+  "lifetime": "0.45s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerA_LaserRefractionOne",
+    "host": "weapon FSC_NODCrawlerA_RefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerA_LaserRefractionObjectThird",
+  "file": "assets/GameObject_NODCrawlerA_LaserRefractionObjectThird.xml",
+  "lifetime": "0.45s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerA_LaserRefractionThree",
+    "host": "weapon FSC_NODCrawlerA_RefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerA_LaserRefractionObjectTwo",
+  "file": "assets/GameObject_NODCrawlerA_LaserRefractionObjectTwo.xml",
+  "lifetime": "0.45s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerA_LaserRefractionTwo",
+    "host": "weapon FSC_NODCrawlerA_RefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerA_MillenniumLasersRefractionObjectOne",
+  "file": "assets/GameObject_NODCrawlerA_MillenniumLasersRefractionObjectOne.xml",
+  "lifetime": "0.45s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerA_MillenniumLasersRefractionOne",
+    "host": "weapon FSC_NODCrawlerA_MillenniumLasersRefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerA_MillenniumLasersRefractionObjectThird",
+  "file": "assets/GameObject_NODCrawlerA_MillenniumLasersRefractionObjectThird.xml",
+  "lifetime": "0.45s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerA_MillenniumLasersRefractionThree",
+    "host": "weapon FSC_NODCrawlerA_MillenniumLasersRefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerA_MillenniumLasersRefractionObjectTwo",
+  "file": "assets/GameObject_NODCrawlerA_MillenniumLasersRefractionObjectTwo.xml",
+  "lifetime": "0.45s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerA_MillenniumLasersRefractionTwo",
+    "host": "weapon FSC_NODCrawlerA_MillenniumLasersRefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_LaserRefractionObjectOne",
+  "file": "assets/GameObject_NODCrawlerB_LaserRefractionObjectOne.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerB_LaserRefractionOne",
+    "host": "weapon FSC_NODCrawlerB_RefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_LaserRefractionObjectThird",
+  "file": "assets/GameObject_NODCrawlerB_LaserRefractionObjectThird.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerB_LaserRefractionThree",
+    "host": "weapon FSC_NODCrawlerB_RefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_LaserRefractionObjectTwo",
+  "file": "assets/GameObject_NODCrawlerB_LaserRefractionObjectTwo.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerB_LaserRefractionTwo",
+    "host": "weapon FSC_NODCrawlerB_RefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_MillenniumLasersRefractionObjectOne",
+  "file": "assets/GameObject_NODCrawlerB_MillenniumLasersRefractionObjectOne.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerB_MillenniumLasersRefractionOne",
+    "host": "weapon FSC_NODCrawlerB_MillenniumLasersRefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_MillenniumLasersRefractionObjectThird",
+  "file": "assets/GameObject_NODCrawlerB_MillenniumLasersRefractionObjectThird.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerB_MillenniumLasersRefractionThree",
+    "host": "weapon FSC_NODCrawlerB_MillenniumLasersRefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_MillenniumLasersRefractionObjectTwo",
+  "file": "assets/GameObject_NODCrawlerB_MillenniumLasersRefractionObjectTwo.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODCrawlerB_MillenniumLasersRefractionTwo",
+    "host": "weapon FSC_NODCrawlerB_MillenniumLasersRefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_Projectile",
+  "file": "assets/GameObject_NODCrawlerB_Projectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODCrawlerB_Projectile_FirestormIgnition",
+  "file": "assets/GameObject_NODCrawlerB_Projectile_FirestormIgnition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_NODDevilsTongue",
+  "file": "assets/GameObject_NODDrillerPod_NODDevilsTongue.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODDevilsTongue",
+    "host": "FSC_NODDrillerPodBeacon_NODDevilsTongue",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_NODEiffel",
+  "file": "assets/GameObject_FSC_NODDrillerPod_NODEiffel.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODEiffel",
+    "host": "FSC_NODDrillerPodBeacon_NODEiffel",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_NODFlameTank",
+  "file": "assets/GameObject_FSC_NODDrillerPod_NODFlameTank.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODFlameTank",
+    "host": "FSC_NODDrillerPodBeacon_NODFlameTank",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_NODMantis",
+  "file": "assets/GameObject_FSC_NODDrillerPod_NODMantis.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODMantis",
+    "host": "FSC_NODDrillerPodBeacon_NODMantis",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_NODPurifier",
+  "file": "assets/GameObject_FSC_NODDrillerPod_NODPurifier.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODPurifier",
+    "host": "FSC_NODDrillerPodBeacon_NODPurifier",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_NODStealthTank_EP1",
+  "file": "assets/GameObject_FSC_NODDrillerPod_NODStealthTank_EP1.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODStealthTank_EP1",
+    "host": "FSC_NODDrillerPodBeacon_NODStealthTank_EP1",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_SM_NODFaithfulLiberators",
+  "file": "assets/GameObject_FSC_NODDrillerPod_SM_NODFaithfulLiberators.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODDeploymentPod_NODFaithfulLiberators",
+    "host": "FSC_NODDrillerPodBeacon_SM_NODFaithfulLiberators",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODDrillerPod_ScorpionTank_EP1",
+  "file": "assets/GameObject_NODDrillerPod_ScorpionTank_EP1.xml",
+  "lifetime": "0.75s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_SummonNODBurrowPod_NODScorpionTankMKIV",
+    "host": "FSC_NODDrillerPodBeacon_NODScorpionTank_IV",
+    "module": "CreateObjectDie",
+    "repeat": "CreateObjectDie",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODEiffel_PlasmaBlasterProjectile",
+  "file": "assets/GameObject_NODEiffel_PlasmaBlasterProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODEiffel_PlasmaBlasterProjectile_BlueTiberiumReserves",
+  "file": "assets/GameObject_NODEiffel_PlasmaBlasterProjectile_BlueTiberiumReserves.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODEiffel_PlasmaBlasterProjectile_Veteran",
+  "file": "assets/GameObject_NODEiffel_PlasmaBlasterProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODEiffel_PlasmaBlasterProjectile_Veteran_BlueTiberiumReserves",
+  "file": "assets/GameObject_NODEiffel_PlasmaBlasterProjectile_Veteran_BlueTiberiumReserves.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODFlameColumnFireball_Projectile",
+  "file": "assets/GameObject_NODFlameColumnFireball_Projectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODFlameColumnFireball_Projectile_FirestormIgnition",
+  "file": "assets/GameObject_NODFlameColumnFireball_Projectile_FirestormIgnition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericFirestormDummyProjectile",
+  "file": "assets/GameObject_NODGenericFirestormDummyProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericProjectileFirestormEffect_Artillery",
+  "file": "assets/GameObject_NODGenericProjectileFirestormEffect_Artillery.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "FireWeaponUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODGenericProjectileFirestormEffect_Artillery",
+    "host": "weapon FSC_NODGenericFirestormDummyWeaponWarhead_Artillery",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile",
+  "file": "assets/GameObject_NODGenericRocketProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_BlueTibcore",
+  "file": "assets/GameObject_NODGenericRocketProjectile_BlueTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_RedTibcore",
+  "file": "assets/GameObject_NODGenericRocketProjectile_RedTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_Tibcore",
+  "file": "assets/GameObject_NODGenericRocketProjectile_Tibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_Veteran",
+  "file": "assets/GameObject_NODGenericRocketProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_Veteran_BlueTibcore",
+  "file": "assets/GameObject_NODGenericRocketProjectile_Veteran_BlueTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_Veteran_RedTibcore",
+  "file": "assets/GameObject_NODGenericRocketProjectile_Veteran_RedTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODGenericRocketProjectile_Veteran_Tibcore",
+  "file": "assets/GameObject_NODGenericRocketProjectile_Veteran_Tibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODIgnitorProjectile",
+  "file": "assets/GameObject_NODIgnitorProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODIndraArtillery_ElectricalLasso_Projectile",
+  "file": "assets/GameObject_FSC_NODIndraArtillery_ElectricalLasso_Projectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODIndraArtillery_ElectricalLasso_Projectile_FirestormIgnition",
+  "file": "assets/GameObject_FSC_NODIndraArtillery_ElectricalLasso_Projectile_FirestormIgnition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODIndraArtillery_ElectricalLasso_Projectile_Veteran",
+  "file": "assets/GameObject_FSC_NODIndraArtillery_ElectricalLasso_Projectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODIndraArtillery_ElectricalLasso_Projectile_Veteran_FirestormIgnition",
+  "file": "assets/GameObject_FSC_NODIndraArtillery_ElectricalLasso_Projectile_Veteran_FirestormIgnition.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODObeliskOfRevelation_LaserRefractionObjectOne",
+  "file": "assets/GameObject_NODObeliskOfRevelation_LaserRefractionObjectOne.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODObeliskOfRevelation_LaserRefractionOne",
+    "host": "weapon FSC_NODObeliskOfRevelation_RefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODObeliskOfRevelation_LaserRefractionObjectThird",
+  "file": "assets/GameObject_NODObeliskOfRevelation_LaserRefractionObjectThird.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODObeliskOfRevelation_LaserRefractionThree",
+    "host": "weapon FSC_NODObeliskOfRevelation_RefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODObeliskOfRevelation_LaserRefractionObjectTwo",
+  "file": "assets/GameObject_NODObeliskOfRevelation_LaserRefractionObjectTwo.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODObeliskOfRevelation_LaserRefractionTwo",
+    "host": "weapon FSC_NODObeliskOfRevelation_RefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODObeliskOfRevelation_MillenniumLasersRefractionObjectOne",
+  "file": "assets/GameObject_NODObeliskOfRevelation_MillenniumLasersRefractionObjectOne.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODObeliskOfRevelation_MillenniumLasersRefractionOne",
+    "host": "weapon FSC_NODObeliskOfRevelation_MillenniumLasersRefractionWarheadOne",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODObeliskOfRevelation_MillenniumLasersRefractionObjectThird",
+  "file": "assets/GameObject_NODObeliskOfRevelation_MillenniumLasersRefractionObjectThird.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODObeliskOfRevelation_MillenniumLasersRefractionThree",
+    "host": "weapon FSC_NODObeliskOfRevelation_MillenniumLasersRefractionWarheadThree",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODObeliskOfRevelation_MillenniumLasersRefractionObjectTwo",
+  "file": "assets/GameObject_NODObeliskOfRevelation_MillenniumLasersRefractionObjectTwo.xml",
+  "lifetime": "0.7s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "WeaponSetUpdate",
+   "AIUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "FSC_OCL_NODObeliskOfRevelation_MillenniumLasersRefractionTwo",
+    "host": "weapon FSC_NODObeliskOfRevelation_MillenniumLasersRefractionWarheadTwo",
+    "module": "WeaponOCLNugget",
+    "repeat": "per shot"
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_BlueTibcore",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_BlueTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_RedTibcore",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_RedTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_Tibcore",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_Tibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_Veteran",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_Veteran_BlueTibcore",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_Veteran_BlueTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_Veteran_RedTibcore",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_Veteran_RedTibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODStealthTank_VehE_RocketProjectile_Veteran_Tibcore",
+  "file": "assets/GameObject_NODStealthTank_VehE_RocketProjectile_Veteran_Tibcore.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODTankShellProjectile",
+  "file": "assets/GameObject_NODTankShellProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODTankShellProjectile_IgnitorRounds",
+  "file": "assets/GameObject_NODTankShellProjectile_IgnitorRounds.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODTankShellProjectile_Veteran",
+  "file": "assets/GameObject_NODTankShellProjectile_Veteran.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_NODTankShellProjectile_Veteran_IgnitorRounds",
+  "file": "assets/GameObject_NODTankShellProjectile_Veteran_IgnitorRounds.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_StartingFundsRetireToken",
+  "file": "assets/GameObject_FSC_StartingFundsRetireToken.xml",
+  "lifetime": "1s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_RetireStartingFunds",
+    "host": "FSC_StartingFundsUseToken",
+    "module": "OCLUpdate",
+    "repeat": "once",
+    "amount": "1",
+    "delay": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_StartingFundsUseToken",
+  "file": "assets/GameObject_FSC_StartingFundsUseToken.xml",
+  "lifetime": "2s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "LifetimeUpdate",
+   "OCLUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsAlien",
+    "host": "FSC_EmergencyRequisitionsProviderAlien",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsAlien",
+    "host": "FR_AIControllerAlien",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FSC_EmergencyRequisitionsProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FR_AIControllerGDIOffensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FR_AIControllerGDIDefensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FR_AIControllerGDISupport",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FSC_EmergencyRequisitionsProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FR_AIControllerNODOffensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FR_AIControllerNODDefensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FR_AIControllerNODSupport",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "FSC_SupplyClickMoney",
+  "file": "assets/GameObject_FSC_SupplyClickMoney.xml",
+  "lifetime": "1.5s",
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [
+   "AutoDepositUpdate",
+   "LifetimeUpdate"
+  ],
+  "creators": [
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsAlien",
+    "host": "FSC_EmergencyRequisitionsProviderAlien",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsAlien",
+    "host": "FR_AIControllerAlien",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FSC_EmergencyRequisitionsProviderGDI",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FR_AIControllerGDIOffensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FR_AIControllerGDIDefensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsGDI",
+    "host": "FR_AIControllerGDISupport",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FSC_EmergencyRequisitionsProviderNOD",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FR_AIControllerNODOffensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FR_AIControllerNODDefensive",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   },
+   {
+    "ocl": "OCL_FSC_EmergencyRequisitionsNOD",
+    "host": "FR_AIControllerNODSupport",
+    "module": "OCLSpecialPower",
+    "repeat": "OCLSpecialPower",
+    "amount": null,
+    "delay": [
+     null,
+     null
+    ]
+   }
+  ],
+  "leak_risk": false
+ },
+ {
+  "object": "SteelTalonsOverloadBeamProjectile",
+  "file": "assets/Stock_GameObject_SteelTalonsOverloadBeamProjectile.xml",
+  "lifetime": null,
+  "replaced_by": [],
+  "persistent": false,
+  "update_modules": [],
+  "creators": [],
+  "leak_risk": false
+ }
+]

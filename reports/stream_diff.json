@@ -1,0 +1,839 @@
+{
+ "native_header": {
+  "asset_count": 19077,
+  "binary_bytes": 313316432,
+  "max_binary": 1280880,
+  "max_relo": 35716,
+  "max_imp": 5296
+ },
+ "addon_header": {
+  "asset_count": 26298,
+  "binary_bytes": 448878926,
+  "max_binary": 1456768,
+  "max_relo": 46572,
+  "max_imp": 5296
+ },
+ "by_type": [
+  {
+   "type": "Texture",
+   "native_n": 1191,
+   "native_bytes": 117422724,
+   "addon_n": 1578,
+   "addon_bytes": 177510768,
+   "added_n": 387,
+   "added_bytes": 60088044,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "W3DMesh",
+   "native_n": 2360,
+   "native_bytes": 168576532,
+   "addon_n": 2895,
+   "addon_bytes": 221466628,
+   "added_n": 535,
+   "added_bytes": 52890096,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "W3DAnimation",
+   "native_n": 918,
+   "native_bytes": 12130660,
+   "addon_n": 1426,
+   "addon_bytes": 29991716,
+   "added_n": 508,
+   "added_bytes": 17861056,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "GameObject",
+   "native_n": 1387,
+   "native_bytes": 8984432,
+   "addon_n": 1721,
+   "addon_bytes": 11875274,
+   "added_n": 334,
+   "added_bytes": 2203724,
+   "changed_n": 56,
+   "changed_delta": 687118,
+   "removed_n": 0
+  },
+  {
+   "type": "FXList",
+   "native_n": 581,
+   "native_bytes": 1657728,
+   "addon_n": 708,
+   "addon_bytes": 2033332,
+   "added_n": 127,
+   "added_bytes": 375604,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "WeaponTemplate",
+   "native_n": 986,
+   "native_bytes": 1155756,
+   "addon_n": 1397,
+   "addon_bytes": 1490636,
+   "added_n": 411,
+   "added_bytes": 333024,
+   "changed_n": 31,
+   "changed_delta": 1856,
+   "removed_n": 0
+  },
+  {
+   "type": "W3DHierarchy",
+   "native_n": 668,
+   "native_bytes": 1000440,
+   "addon_n": 788,
+   "addon_bytes": 1329228,
+   "added_n": 120,
+   "added_bytes": 328788,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "FXParticleSystemTemplate",
+   "native_n": 1568,
+   "native_bytes": 850268,
+   "addon_n": 1991,
+   "addon_bytes": 1077336,
+   "added_n": 423,
+   "added_bytes": 227068,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AudioFile",
+   "native_n": 3582,
+   "native_bytes": 286492,
+   "addon_n": 5919,
+   "addon_bytes": 459388,
+   "added_n": 2337,
+   "added_bytes": 172896,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AudioEvent",
+   "native_n": 917,
+   "native_bytes": 158180,
+   "addon_n": 1588,
+   "addon_bytes": 273056,
+   "added_n": 671,
+   "added_bytes": 114876,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "ObjectCreationList",
+   "native_n": 313,
+   "native_bytes": 213012,
+   "addon_n": 481,
+   "addon_bytes": 299572,
+   "added_n": 168,
+   "added_bytes": 88904,
+   "changed_n": 2,
+   "changed_delta": -2344,
+   "removed_n": 0
+  },
+  {
+   "type": "SpecialPowerTemplate",
+   "native_n": 175,
+   "native_bytes": 112588,
+   "addon_n": 244,
+   "addon_bytes": 162624,
+   "added_n": 69,
+   "added_bytes": 49228,
+   "changed_n": 7,
+   "changed_delta": 808,
+   "removed_n": 0
+  },
+  {
+   "type": "ExperienceLevelTemplate",
+   "native_n": 601,
+   "native_bytes": 156776,
+   "addon_n": 793,
+   "addon_bytes": 206660,
+   "added_n": 192,
+   "added_bytes": 49884,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "W3DContainer",
+   "native_n": 1214,
+   "native_bytes": 186860,
+   "addon_n": 1376,
+   "addon_bytes": 211068,
+   "added_n": 162,
+   "added_bytes": 24208,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "LocomotorTemplate",
+   "native_n": 63,
+   "native_bytes": 21168,
+   "addon_n": 107,
+   "addon_bytes": 35952,
+   "added_n": 44,
+   "added_bytes": 14784,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "UpgradeTemplate",
+   "native_n": 122,
+   "native_bytes": 39956,
+   "addon_n": 167,
+   "addon_bytes": 51044,
+   "added_n": 45,
+   "added_bytes": 10720,
+   "changed_n": 18,
+   "changed_delta": 368,
+   "removed_n": 0
+  },
+  {
+   "type": "UnitAbilityButtonTemplateStore",
+   "native_n": 1,
+   "native_bytes": 29100,
+   "addon_n": 1,
+   "addon_bytes": 36668,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 1,
+   "changed_delta": 7568,
+   "removed_n": 0
+  },
+  {
+   "type": "Multisound",
+   "native_n": 230,
+   "native_bytes": 8264,
+   "addon_n": 379,
+   "addon_bytes": 13408,
+   "added_n": 149,
+   "added_bytes": 5144,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AttributeModifier",
+   "native_n": 95,
+   "native_bytes": 8872,
+   "addon_n": 150,
+   "addon_bytes": 13996,
+   "added_n": 55,
+   "added_bytes": 5124,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "PlayerPowerButtonTemplateStore",
+   "native_n": 1,
+   "native_bytes": 8772,
+   "addon_n": 1,
+   "addon_bytes": 13292,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 1,
+   "changed_delta": 4520,
+   "removed_n": 0
+  },
+  {
+   "type": "LogicCommand",
+   "native_n": 330,
+   "native_bytes": 9236,
+   "addon_n": 488,
+   "addon_bytes": 13660,
+   "added_n": 158,
+   "added_bytes": 4424,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "W3DCollisionBox",
+   "native_n": 478,
+   "native_bytes": 15296,
+   "addon_n": 612,
+   "addon_bytes": 19584,
+   "added_n": 134,
+   "added_bytes": 4288,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "ArmorTemplate",
+   "native_n": 34,
+   "native_bytes": 2568,
+   "addon_n": 71,
+   "addon_bytes": 6472,
+   "added_n": 37,
+   "added_bytes": 3408,
+   "changed_n": 31,
+   "changed_delta": 496,
+   "removed_n": 0
+  },
+  {
+   "type": "LogicCommandSet",
+   "native_n": 180,
+   "native_bytes": 8816,
+   "addon_n": 246,
+   "addon_bytes": 12120,
+   "added_n": 66,
+   "added_bytes": 2772,
+   "changed_n": 61,
+   "changed_delta": 532,
+   "removed_n": 0
+  },
+  {
+   "type": "PackedTextureImage",
+   "native_n": 323,
+   "native_bytes": 11628,
+   "addon_n": 411,
+   "addon_bytes": 14796,
+   "added_n": 88,
+   "added_bytes": 3168,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "SkirmishOpeningMove",
+   "native_n": 48,
+   "native_bytes": 63252,
+   "addon_n": 48,
+   "addon_bytes": 63572,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 32,
+   "changed_delta": 320,
+   "removed_n": 0
+  },
+  {
+   "type": "UnitTypeIcon",
+   "native_n": 9,
+   "native_bytes": 164,
+   "addon_n": 10,
+   "addon_bytes": 184,
+   "added_n": 1,
+   "added_bytes": 20,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "DamageFX",
+   "native_n": 9,
+   "native_bytes": 4380,
+   "addon_n": 9,
+   "addon_bytes": 4380,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AIBudgetStateDefinition",
+   "native_n": 16,
+   "native_bytes": 1328,
+   "addon_n": 16,
+   "addon_bytes": 1328,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AIPersonalityDefinition",
+   "native_n": 159,
+   "native_bytes": 107828,
+   "addon_n": 159,
+   "addon_bytes": 107828,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AIStrategicStateDefinition",
+   "native_n": 236,
+   "native_bytes": 64672,
+   "addon_n": 236,
+   "addon_bytes": 64672,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "AudioFileMP3Passthrough",
+   "native_n": 4,
+   "native_bytes": 184,
+   "addon_n": 4,
+   "addon_bytes": 184,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "HotKeySlot",
+   "native_n": 147,
+   "native_bytes": 6196,
+   "addon_n": 147,
+   "addon_bytes": 6196,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "InGameUISettings",
+   "native_n": 1,
+   "native_bytes": 3168,
+   "addon_n": 1,
+   "addon_bytes": 3168,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "LargeGroupAudioMap",
+   "native_n": 2,
+   "native_bytes": 588,
+   "addon_n": 2,
+   "addon_bytes": 588,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "MappableKey",
+   "native_n": 91,
+   "native_bytes": 1960,
+   "addon_n": 91,
+   "addon_bytes": 1960,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "MultiplayerColor",
+   "native_n": 8,
+   "native_bytes": 400,
+   "addon_n": 8,
+   "addon_bytes": 400,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "OnDemandTexture",
+   "native_n": 4,
+   "native_bytes": 32,
+   "addon_n": 4,
+   "addon_bytes": 32,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "OnlineChatColors",
+   "native_n": 1,
+   "native_bytes": 120,
+   "addon_n": 1,
+   "addon_bytes": 120,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "PhaseEffect",
+   "native_n": 1,
+   "native_bytes": 132,
+   "addon_n": 1,
+   "addon_bytes": 132,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "StaticGameLOD",
+   "native_n": 6,
+   "native_bytes": 480,
+   "addon_n": 6,
+   "addon_bytes": 480,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "TargetingCompareList",
+   "native_n": 2,
+   "native_bytes": 44,
+   "addon_n": 2,
+   "addon_bytes": 44,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "MP3MusicTrack",
+   "native_n": 5,
+   "native_bytes": 548,
+   "addon_n": 5,
+   "addon_bytes": 548,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "OnDemandTextureImage",
+   "native_n": 6,
+   "native_bytes": 216,
+   "addon_n": 6,
+   "addon_bytes": 216,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "RadiusCursorLibrary",
+   "native_n": 1,
+   "native_bytes": 2588,
+   "addon_n": 1,
+   "addon_bytes": 2588,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "InGameUIPlayerPowerCommandSlots",
+   "native_n": 1,
+   "native_bytes": 88,
+   "addon_n": 1,
+   "addon_bytes": 88,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "MiscAudio",
+   "native_n": 1,
+   "native_bytes": 344,
+   "addon_n": 1,
+   "addon_bytes": 344,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  },
+  {
+   "type": "DefaultHotKeys",
+   "native_n": 1,
+   "native_bytes": 1596,
+   "addon_n": 1,
+   "addon_bytes": 1596,
+   "added_n": 0,
+   "added_bytes": 0,
+   "changed_n": 0,
+   "changed_delta": 0,
+   "removed_n": 0
+  }
+ ],
+ "largest_added": [
+  {
+   "name": "W3DMesh:FSC_GUX_AIRCRAFTS_MIRRORPLATING_SKN.ARGUS",
+   "bytes": 1456768
+  },
+  {
+   "name": "W3DMesh:FSC_GUX_AIRCRAFTS_SKN.ARGUS",
+   "bytes": 1456628
+  },
+  {
+   "name": "Texture:FSC_FXExplosionBallB",
+   "bytes": 1398268
+  },
+  {
+   "name": "Texture:FSC_FXFireBlast_5x5",
+   "bytes": 1398268
+  },
+  {
+   "name": "Texture:FSC_FXNodBlast01",
+   "bytes": 1398268
+  },
+  {
+   "name": "Texture:FSC_FXFire02",
+   "bytes": 1398268
+  },
+  {
+   "name": "Texture:FSC_FXFire01",
+   "bytes": 1398268
+  },
+  {
+   "name": "Texture:FSC_FXFire04",
+   "bytes": 1398268
+  },
+  {
+   "name": "W3DMesh:GUAATANK_FP.GUAATANK_BODY",
+   "bytes": 1083672
+  },
+  {
+   "name": "Texture:FSC_GUX_CrawlerB",
+   "bytes": 699204
+  },
+  {
+   "name": "Texture:FSC_GUX_CrawlerA",
+   "bytes": 699204
+  },
+  {
+   "name": "Texture:FSC_GUX_CrawlerC",
+   "bytes": 699204
+  },
+  {
+   "name": "Texture:FSC_NUX_CrawlerA",
+   "bytes": 699204
+  },
+  {
+   "name": "Texture:FSC_NUX_CrawlerB",
+   "bytes": 699204
+  },
+  {
+   "name": "Texture:FSC_NUX_CrawlerC",
+   "bytes": 699204
+  },
+  {
+   "name": "Texture:FSC_FXFire03",
+   "bytes": 699204
+  },
+  {
+   "name": "W3DMesh:FSC_GSX_CRAWLERC_SKN.GSX_CRAWLERC_SKN",
+   "bytes": 671296
+  },
+  {
+   "name": "W3DMesh:FSC_NOD_CRAWLERBURROWINGPOD_SM_SKN.CRAWLERPOD",
+   "bytes": 634284
+  },
+  {
+   "name": "W3DMesh:FSC_NSX_CRAWLERC_SKN.TECH1",
+   "bytes": 557652
+  },
+  {
+   "name": "W3DMesh:FSC_NUX_CRAWLERC_SKN.NEWSKIN",
+   "bytes": 551128
+  },
+  {
+   "name": "W3DMesh:FSC_GUX_CRAWLERA_SKN.GUX_CRAWLERA",
+   "bytes": 493212
+  },
+  {
+   "name": "W3DMesh:FSC_NSX_CRAWLERB_SKN.NEWSKIN",
+   "bytes": 488916
+  },
+  {
+   "name": "W3DMesh:FSC_NUX_CRAWLERA_SKN.NEWSKIN_BASE",
+   "bytes": 482372
+  },
+  {
+   "name": "W3DMesh:FSC_NUX_CRAWLERB_SKN.LEGS",
+   "bytes": 468860
+  },
+  {
+   "name": "W3DMesh:FSC_NUX_CRAWLERC_FP.NUX_CRAWLERC_FP",
+   "bytes": 449456
+  },
+  {
+   "name": "W3DMesh:FSC_GUAATANK_ADAR_SKN.GUAATANK_BODY",
+   "bytes": 447112
+  },
+  {
+   "name": "W3DMesh:GUAATANK_SKN.GUAATANK_BODY",
+   "bytes": 447028
+  },
+  {
+   "name": "W3DMesh:FSC_NSX_CRAWLERA_SKN.NEWSKIN",
+   "bytes": 433736
+  },
+  {
+   "name": "W3DMesh:FSC_GUL_VEHICLEJ_MIRRORPLATING_SKN.GUL_VEHICLEJ",
+   "bytes": 417772
+  },
+  {
+   "name": "W3DMesh:FSC_GUL_VEHICLEJ_SKN.GUL_VEHICLEJ",
+   "bytes": 417632
+  },
+  {
+   "name": "W3DMesh:FSC_NUL_VEHICLEAC_SKN_EP.NUL_VEHICLEAC",
+   "bytes": 415860
+  },
+  {
+   "name": "W3DMesh:FSC_NUL_VEHICLEAC_DIEA_EP.NUL_VEHICLEAC",
+   "bytes": 415860
+  },
+  {
+   "name": "W3DMesh:FSC_NUL_VEHICLEAC_SKN.NUL_VEHICLEAC",
+   "bytes": 415776
+  },
+  {
+   "name": "W3DMesh:FSC_NUL_VEHICLEAC_DIEA.NUL_VEHICLEAC",
+   "bytes": 415776
+  },
+  {
+   "name": "W3DMesh:FSC_NSL_STRUCTUREK_SKN.NSL_STRUCTUREK",
+   "bytes": 408472
+  },
+  {
+   "name": "W3DMesh:FSC_NSL_STRUCTUREK_SKNR.NSL_STRUCTUREK",
+   "bytes": 408472
+  },
+  {
+   "name": "W3DMesh:FSC_GUX_CRAWLERC_SKN.GUX_CRAWLERC",
+   "bytes": 388676
+  },
+  {
+   "name": "W3DMesh:FSC_NSX_CRAWLERA_SKN.TECH3",
+   "bytes": 380504
+  },
+  {
+   "name": "W3DMesh:FSC_GSX_CRAWLERB_SKN.GSX_CRAWLERB",
+   "bytes": 378740
+  },
+  {
+   "name": "W3DMesh:FSC_GUTITAN_FP.GUTITAN",
+   "bytes": 377568
+  },
+  {
+   "name": "W3DAnimation:FSC_GSX_CRAWLERC_UT2_AIDB",
+   "bytes": 370624
+  },
+  {
+   "name": "W3DMesh:FSC_GSX_CRAWLERA_SKN.GSX_CRWLRA",
+   "bytes": 368072
+  },
+  {
+   "name": "W3DAnimation:FSC_GSX_CRAWLERC_UT3_AIDB",
+   "bytes": 366852
+  },
+  {
+   "name": "W3DMesh:FSC_GUM_AIRCRAFTP_MIRRORPLATING_SKN.GUM_AIRCRAFTP",
+   "bytes": 363428
+  },
+  {
+   "name": "W3DMesh:FSC_GUM_AIRCRAFTP_SKN.GUM_AIRCRAFTP",
+   "bytes": 363328
+  },
+  {
+   "name": "Texture:FSC_NODTemplar",
+   "bytes": 360140
+  },
+  {
+   "name": "W3DAnimation:FSC_GSX_CRAWLERA_UT2_IDLB",
+   "bytes": 357552
+  },
+  {
+   "name": "W3DMesh:FSC_GUL_VEHICLEG_MIRRORPLATING_SKN.GUL_VEHICLEG",
+   "bytes": 354496
+  },
+  {
+   "name": "W3DMesh:FSC_GUL_VEHICLEG_SKN.GUL_VEHICLEG",
+   "bytes": 354260
+  },
+  {
+   "name": "W3DMesh:FSC_GUVEHICLEF_MIRRORPLATING_SKN.GUVEHICLEF",
+   "bytes": 351640
+  },
+  {
+   "name": "Texture:FSC_GUObject_Holes",
+   "bytes": 349692
+  },
+  {
+   "name": "Texture:FSC_GUVehicleA_NRM",
+   "bytes": 349692
+  },
+  {
+   "name": "W3DMesh:FSC_GUM_AIRCRAFTP_FP.GUM_AIRCRAFTP_FP",
+   "bytes": 342392
+  },
+  {
+   "name": "W3DAnimation:FSC_GSX_CRAWLERA_UT3_IDLB",
+   "bytes": 330412
+  },
+  {
+   "name": "W3DMesh:GUVEHICLEF_SKN.GUVEHICLEF",
+   "bytes": 328008
+  },
+  {
+   "name": "W3DMesh:GUVEHICLEF_SKNR.GUVEHICLEF",
+   "bytes": 328008
+  },
+  {
+   "name": "W3DMesh:FSC_GUX_CRAWLERC_FP.GUX_CRAWLERC_FP",
+   "bytes": 319496
+  },
+  {
+   "name": "W3DMesh:FSC_GUSTLSHAT_FP.STEELSHATTERER",
+   "bytes": 316988
+  },
+  {
+   "name": "W3DMesh:FSC_NUX_CRAWLERB_SKN.CRWLRUNIT",
+   "bytes": 302864
+  },
+  {
+   "name": "W3DMesh:NUWODTNK_FP.WODBODY",
+   "bytes": 299504
+  }
+ ],
+ "added_count": 7221,
+ "changed_count": 240,
+ "removed_count": 0
+}
