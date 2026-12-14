@@ -23,7 +23,6 @@ Everything else looked at, including the crawler AI helpers, periodic area scans
 - [`docs/FINDINGS.md`](docs/FINDINGS.md): every finding with its evidence, the fixes and how each was proven not to change gameplay.
 - [`docs/RECON.md`](docs/RECON.md): the survey of the addon's sources and what was compared against what.
 - [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md): the in-game benchmark method.
-- [`docs/CLEANUP_LOG.md`](docs/CLEANUP_LOG.md): files deleted during the work.
 - [`reports/`](reports/): the generated reports.
 
 No game files are stored here. The tools read a local copy of the addon and of native Firestorm.
