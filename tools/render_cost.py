@@ -13,7 +13,7 @@ import re, statistics
 from pathlib import Path
 from common import addon_defs, native_defs, tag, write_report, SOURCE, PROJECTS
 
-NATIVE = PROJECTS / 'Firestorm Unpacked' / 'source' / 'streams' / 'BaseGameplay'
+NATIVE = PROJECTS / 'CNC3-TW_Misc' / 'Firestorm Unpacked' / 'source' / 'streams' / 'BaseGameplay'
 ID = re.compile(rb'<(W3DMesh|W3DContainer|W3DHierarchy)\s[^>]*?id="([^"]+)"')
 
 

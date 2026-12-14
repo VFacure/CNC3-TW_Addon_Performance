@@ -14,8 +14,8 @@ Updated 2026-11-13. Read-only survey; nothing in the addon project was changed.
 | Addon compiled stream | `_AddonBuild/release-candidate/data/mod.*` | 26,298 assets, 428.1 MiB binary. |
 | Native Firestorm 1.12 compiled stream | `_AddonBuild/baseline/data/mod.*` | 19,077 assets, 298.8 MiB. |
 | Native 1.12 gameplay XML | `_AddonBuild/inputs/firestorm-112-source.pkl` | 4,223 gameplay declarations (objects, weapons, OCLs, upgrades...). |
-| Native FX and models XML | `..\Firestorm Unpacked\source\streams\BaseGameplay` | Firestorm 1.11.12 recovery; 1.12 changed gameplay, not the FX/art library. Stock-TW art used by native units is not in it. |
-| Original Resonance source | `..\Tiberium Resonance Unpacked\Unpack\KWBuild\source` | Used to check whether imported values were changed on import. |
+| Native FX and models XML | `..\CNC3-TW_Misc\Firestorm Unpacked\source\streams\BaseGameplay` | Firestorm 1.11.12 recovery; 1.12 changed gameplay, not the FX/art library. Stock-TW art used by native units is not in it. |
+| Original Resonance source | `..\CNC3-TW_Misc\Tiberium Resonance Unpacked\Unpack\KWBuild\source` | Used to check whether imported values were changed on import. |
 
 **Source = runtime check:** every addon-new asset compiled from the current source (`compile-112-053/mod_crawler.*`) is byte-identical to the release stream, except the four Defensive-crawler deployed objects, which come from the later `CrawlerInfantryExit052.xml` patch (and are read from that file). So the source-level analysis describes what the game runs.
 

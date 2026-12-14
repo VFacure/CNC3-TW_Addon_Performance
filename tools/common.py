@@ -12,7 +12,7 @@ SOURCE = BUILD / 'source'
 NATIVE_PKL = BUILD / 'inputs' / 'firestorm-112-source.pkl'   # native Firestorm 1.12 gameplay XML (4,223 decls)
 NATIVE_STREAM = BUILD / 'baseline' / 'data'                  # native Firestorm 1.12 compiled global stream
 ADDON_STREAM = BUILD / 'release-candidate' / 'data'          # addon merged global stream (packaged into the addon BIG)
-RESONANCE_TOOLS = PROJECTS / 'Tiberium Resonance Unpacked' / 'Unpack' / 'tools'
+RESONANCE_TOOLS = PROJECTS / 'CNC3-TW_Misc' / 'Tiberium Resonance Unpacked' / 'Unpack' / 'tools'
 
 NS = '{uri:ea.com:eala:asset}'
 # Authored files merged after mod.xml (AI-era incremental patches); later wins.

@@ -19,7 +19,7 @@ import json, statistics, xml.etree.ElementTree as E
 from pathlib import Path
 from common import addon_defs, tag, write_report, REPORTS, PROJECTS
 
-NATIVE_FX = PROJECTS / 'Firestorm Unpacked' / 'source' / 'streams' / 'BaseGameplay'
+NATIVE_FX = PROJECTS / 'CNC3-TW_Misc' / 'Firestorm Unpacked' / 'source' / 'streams' / 'BaseGameplay'
 CPU_TYPES = {'PARTICLE', 'TRAIL', 'STREAK', 'DRAWABLE'}
 
 
